@@ -56,12 +56,19 @@ The Baseline CNN showed stable performance (77.16%) but required nearly the full
 
 The project is organized into the following file structure for clarity and modularity:
 ├── data/                  # Local directory for CIFAR-10 dataset
+
 ├── venv/                  # Python Virtual Environment (ignored by Git)
+
 ├── models.py              # Defines all CNN architectures (Baseline, ResNet, Depthwise)
+
 ├── data_utils.py          # Handles Data Augmentation, Normalization, and DataLoader setup
+
 ├── train_utils.py         # Contains utility classes (EarlyStopping, Metrics calculation)
+
 ├── main.py                # Main script for training loop and model comparison
+
 ├── README.md              # Project documentation (this file)
+
 └── .gitignore             # Files to exclude from Git (e.g., checkpoints, data)
 
 ### 2. Requirements:
@@ -84,3 +91,4 @@ pip install torch torchvision numpy scikit-learn matplotlib
     python main.py
     ```
     *(Note: Training will automatically utilize a CUDA-enabled GPU if available, or fall back to CPU.)*
+
